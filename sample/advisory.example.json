@@ -1,0 +1,9 @@
+{
+  "_comment": "EXAMPLE ONLY - copy real fixed versions from your distro security advisory",
+  "cve": "CVE-2026-136270 (example table)",
+  "fixed": {
+    "debian-12": "2.36-9+deb12u7",
+    "ubuntu-24.04": "2.39-0ubuntu8.4"
+  },
+  "is_example": true
+}

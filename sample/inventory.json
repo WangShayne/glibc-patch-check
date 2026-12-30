@@ -1,0 +1,26 @@
+[
+  {
+    "host": "web-1",
+    "distro": "debian",
+    "release": "12",
+    "glibc_version": "2.36-9+deb12u7"
+  },
+  {
+    "host": "web-2",
+    "distro": "debian",
+    "release": "12",
+    "glibc_version": "2.36-9+deb12u4"
+  },
+  {
+    "host": "db-1",
+    "distro": "ubuntu",
+    "release": "24.04",
+    "glibc_version": "2.39-0ubuntu8.3"
+  },
+  {
+    "host": "old-1",
+    "distro": "centos",
+    "release": "7",
+    "glibc_version": "2.17"
+  }
+]
