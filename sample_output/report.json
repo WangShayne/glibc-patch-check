@@ -1,0 +1,43 @@
+{
+  "cve": "CVE-2026-136270 (example table)",
+  "summary": {
+    "patched": 1,
+    "vulnerable": 2,
+    "unknown": 1
+  },
+  "hosts": [
+    {
+      "host": "web-1",
+      "distro": "debian",
+      "release": "12",
+      "glibc_version": "2.36-9+deb12u7",
+      "fixed_version": "2.36-9+deb12u7",
+      "status": "patched"
+    },
+    {
+      "host": "web-2",
+      "distro": "debian",
+      "release": "12",
+      "glibc_version": "2.36-9+deb12u4",
+      "fixed_version": "2.36-9+deb12u7",
+      "status": "vulnerable"
+    },
+    {
+      "host": "db-1",
+      "distro": "ubuntu",
+      "release": "24.04",
+      "glibc_version": "2.39-0ubuntu8.3",
+      "fixed_version": "2.39-0ubuntu8.4",
+      "status": "vulnerable"
+    },
+    {
+      "host": "old-1",
+      "distro": "centos",
+      "release": "7",
+      "glibc_version": "2.17",
+      "fixed_version": null,
+      "status": "unknown"
+    }
+  ],
+  "advisory_sha256": "66afbdb523c3f7bbdc306f74fd590899f6c99db811d82a45d18e12f9151bd477"
+}
